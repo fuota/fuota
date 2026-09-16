@@ -1,6 +1,6 @@
 # Hi, I'm Tam 👋
 
-Incoming M.S. Computer Science @ Stony Brook University · B.S. Computer Science @ USF (Summa Cum Laude)
+Currently M.S. Computer Science @ Stony Brook University · B.S. Computer Science @ USF (Summa Cum Laude)
 
 I build AI-driven and full-stack systems — LLM agent pipelines, real-time robotics/wearable integrations, and production web apps.
 
