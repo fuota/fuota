@@ -2,7 +2,7 @@
 
 Currently M.S. Computer Science @ Stony Brook University · B.S. Computer Science @ USF (Summa Cum Laude)
 
-I build AI-driven and full-stack systems — LLM agent pipelines, real-time robotics/wearable integrations, and production web apps.
+I build AI-driven and full-stack systems: LLM agent pipelines, real-time robotics/wearable integrations, and production web apps.
 
 📫 [phuongtam1072@gmail.com](mailto:phuongtam1072@gmail.com) · [LinkedIn](https://linkedin.com/in/tamdo00) · [Website](https://fuota.github.io/tammydo/)
 
